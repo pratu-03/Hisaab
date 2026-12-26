@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+database/*.sql
+main_backup.py
+main_before_class_repair.py
+test_connection.py
